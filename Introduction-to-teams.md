@@ -7,4 +7,4 @@
 |1|Mahesh|<img src="https://github.com/Samrudhi33Patil/sammu/blob/main/mesI.jpg" width=200px height=200px>| | |9741917607|
 |2|Parasnath|<img src="https://github.com/Samrudhi33Patil/sammu/blob/main/parI.jpg" width=200px height=200px>| | |8217898576|
 |3|Preeti|<img src="https://github.com/Samrudhi33Patil/sammu/blob/main/preI.jpg" width=200px height=200px>| | |8792817707|
-|4|Samrudhi|<img src="https://github.com/Samrudhi33Patil/sammu/blob/main/samI.jpg" width=200px height=200px>| | |9663226072|
+|4|Samrudhi|<img src="https://github.com/Samrudhi33Patil/sammu/blob/main/samI.jpg" width=200px height=200px>|Singing,Anime|ShriNagar, Vantumari colony, belagavi |9663226072|
